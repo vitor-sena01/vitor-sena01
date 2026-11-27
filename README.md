@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,docker,git,github,git,angular,vscode&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,docker,git,github,react,angular,vscode&theme=light" />
 
 </div>
 
