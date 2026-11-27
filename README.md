@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f2937,100:374151&height=160&section=header&text=Vitor%20Sena&fontSize=48&fontColor=ffffff&fontAlignY=50&desc=Desenvolvimento%20%7C%20Tecnologia%20%7C%20Inova%C3%A7%C3%A3o&descSize=15&descAlignY=75" width="100%"/>
@@ -27,7 +27,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,docker,git,github,idea,vscode&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,spring,js,html,css,mysql,docker,git,github,git,angular,vscode&theme=light" />
 
 </div>
 
@@ -60,6 +60,8 @@ Aqui compartilho projetos acadêmicos, experimentos e aplicações desenvolvidas
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vitor-sena01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-181717?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/vitordeoliveirasena)
+[![Portfólio](https://img.shields.io/badge/Portfólio-181717?style=for-the-badge&logo=vercel&logoColor=8A2BE2)](https://vitor-sena.vercel.app)
 
 </div>
 
@@ -68,4 +70,3 @@ Aqui compartilho projetos acadêmicos, experimentos e aplicações desenvolvidas
 *"Sua versão de amanhã começa hoje."*
 
 </div>
-```
